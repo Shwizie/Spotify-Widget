@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+
+<head>
+    <link rel="stylesheet" href="/ASSETS/CSS/widget.css">
+    <script type="text/javascript" src="https://unpkg.com/@streamerbot/client/dist/streamerbot-client.js"></script>
+    <script src="https://kit.fontawesome.com/13706f0fd6.js" crossorigin="anonymous"></script>
+    <title>Spotify App</title>
+</head>
+
+<body id="body">
+    <div class="container">
+        <div id="widget" class="widget" data-expanded="true">
+            <div id="wrapper" class="wrapper">
+                <div class="contents">
+                    <div id="img" class="img">
+                        <div class="line"></div>
+                        <img id="art" class="art" crossorigin="anonymous" src="/ASSETS/IMAGES/Crown-(purple).png">
+                        <img id="artHalo" class="artHalo" crossorigin="anonymous" src="/ASSETS/IMAGES/Crown-(purple).png">
+                    </div>
+                    <div id="track" class="track">
+                        <div id="info" class="info">
+                            <div class="scroller">
+                                <p id="title" class="title">Spotify Widget</p>
+                            </div>
+                            <div class="scroller">
+                                <p id="artist" class="artist">by shwizie ・ twitch.tv / shwizie 🎥</p>
+                            </div>
+                        </div>
+                        <div id="prog" class="prog">
+                            <p id="progress" class="progress time">💜</p>
+                            <div class="rangeContent">
+                                <div class="range-slider">
+                                    <div class="range-slider-line" id="range-line"></div>
+                                </div>
+                                <input type="range" class="range-input" id="range-input" min="0" max="500" value="500"
+                                    step="1">
+                            </div>
+                            <p id="duration" class="duration time">🤍</p>
+                        </div>
+                    </div>
+                </div>
+                <img id="bgart" class="bgart" crossorigin="anonymous" src="/ASSETS/IMAGES/plugging.jpg">
+            </div>
+        </div>
+    </div>
+    <script type="module" src="/ASSETS/JAVASCRIPT/widget.js"></script>
+    <script src='https://cdnjs.cloudflare.com/ajax/libs/vibrant.js/1.0.0/Vibrant.min.js'></script>
+</body>
+
+</html>
